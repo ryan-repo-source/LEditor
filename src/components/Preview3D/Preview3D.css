@@ -1,0 +1,312 @@
+.preview-3d-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  animation: fadeIn 0.3s;
+}
+
+.preview-3d-container {
+  background: #1a1a1c;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 800px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.preview-3d-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #3a3a3f;
+}
+
+.preview-3d-header h3 {
+  margin: 0;
+  color: #fff;
+  font-size: 20px;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 32px;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.close-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.preview-3d-scene {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1200px;
+  padding: 40px;
+  cursor: grab;
+  user-select: none;
+  min-height: 400px;
+}
+
+.preview-3d-scene:active {
+  cursor: grabbing;
+}
+
+.product-3d {
+  transform-style: preserve-3d;
+  transition: transform 0.1s;
+}
+
+/* Mug/Cup 3D */
+.mug-3d {
+  width: 200px;
+  height: 250px;
+  position: relative;
+}
+
+.mug-body {
+  width: 200px;
+  height: 250px;
+  position: relative;
+  transform-style: preserve-3d;
+}
+
+.mug-front, .mug-back, .mug-left, .mug-right {
+  position: absolute;
+  width: 200px;
+  height: 250px;
+  background: #fff;
+  background-size: cover;
+  background-position: center;
+}
+
+.mug-front { transform: translateZ(100px); }
+.mug-back { transform: translateZ(-100px) rotateY(180deg); background: #f0f0f0; }
+.mug-left { transform: rotateY(-90deg) translateZ(100px); background: #f5f5f5; }
+.mug-right { transform: rotateY(90deg) translateZ(100px); background: #f5f5f5; }
+
+.mug-top, .mug-bottom {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background: #e0e0e0;
+}
+
+.mug-top { transform: rotateX(90deg) translateZ(125px); border-radius: 50%; }
+.mug-bottom { transform: rotateX(-90deg) translateZ(125px); border-radius: 50%; }
+
+.mug-handle {
+  position: absolute;
+  right: -40px;
+  top: 50px;
+  width: 60px;
+  height: 150px;
+  border: 15px solid #fff;
+  border-left: none;
+  border-radius: 0 50% 50% 0;
+  transform: translateZ(100px);
+}
+
+/* T-Shirt 3D */
+.tshirt-3d {
+  width: 300px;
+  height: 350px;
+  position: relative;
+}
+
+.tshirt-body {
+  width: 300px;
+  height: 350px;
+  position: relative;
+  transform-style: preserve-3d;
+}
+
+.tshirt-front, .tshirt-back, .tshirt-left, .tshirt-right {
+  position: absolute;
+  width: 300px;
+  height: 350px;
+  background: #fff;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.tshirt-front { transform: translateZ(50px); }
+.tshirt-back { transform: translateZ(-50px) rotateY(180deg); background-color: #f0f0f0; }
+.tshirt-left { transform: rotateY(-90deg) translateZ(150px); background: #f5f5f5; }
+.tshirt-right { transform: rotateY(90deg) translateZ(150px); background: #f5f5f5; }
+
+.tshirt-sleeves {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+}
+
+.sleeve-left, .sleeve-right {
+  position: absolute;
+  width: 80px;
+  height: 120px;
+  background: #fff;
+  top: 50px;
+}
+
+.sleeve-left { left: -60px; transform: rotateY(-30deg) translateZ(25px); }
+.sleeve-right { right: -60px; transform: rotateY(30deg) translateZ(25px); }
+
+/* Bottle 3D */
+.bottle-3d {
+  width: 150px;
+  height: 400px;
+  position: relative;
+}
+
+.bottle-body {
+  width: 150px;
+  height: 350px;
+  position: relative;
+  transform-style: preserve-3d;
+}
+
+.bottle-front, .bottle-back, .bottle-left, .bottle-right {
+  position: absolute;
+  width: 150px;
+  height: 350px;
+  background: rgba(255, 255, 255, 0.9);
+  background-size: cover;
+  background-position: center;
+}
+
+.bottle-front { transform: translateZ(75px); }
+.bottle-back { transform: translateZ(-75px) rotateY(180deg); }
+.bottle-left { transform: rotateY(-90deg) translateZ(75px); }
+.bottle-right { transform: rotateY(90deg) translateZ(75px); }
+
+.bottle-cap {
+  position: absolute;
+  top: -30px;
+  left: 25px;
+  width: 100px;
+  height: 30px;
+  background: #333;
+  border-radius: 50% 50% 0 0;
+  transform: translateZ(75px);
+}
+
+/* Box/Packaging 3D */
+.box-3d {
+  width: 300px;
+  height: 300px;
+  position: relative;
+  transform-style: preserve-3d;
+}
+
+.box-front, .box-back, .box-left, .box-right, .box-top, .box-bottom {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: #fff;
+  background-size: cover;
+  background-position: center;
+  border: 1px solid #ddd;
+}
+
+.box-front { transform: translateZ(150px); }
+.box-back { transform: translateZ(-150px) rotateY(180deg); background: #f0f0f0; }
+.box-left { transform: rotateY(-90deg) translateZ(150px); background: #f5f5f5; }
+.box-right { transform: rotateY(90deg) translateZ(150px); background: #f5f5f5; }
+.box-top { transform: rotateX(90deg) translateZ(150px); background: #e0e0e0; }
+.box-bottom { transform: rotateX(-90deg) translateZ(150px); background: #e0e0e0; }
+
+/* Default 3D */
+.default-3d {
+  width: 400px;
+  height: 400px;
+  position: relative;
+  transform-style: preserve-3d;
+}
+
+.default-front, .default-back {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: #fff;
+  background-size: cover;
+  background-position: center;
+}
+
+.default-front { transform: translateZ(50px); }
+.default-back { transform: translateZ(-50px) rotateY(180deg); background: #f0f0f0; }
+
+.preview-3d-controls {
+  padding: 20px;
+  border-top: 1px solid #3a3a3f;
+  text-align: center;
+}
+
+.preview-3d-controls p {
+  margin: 0 0 15px;
+  color: #b4b4b8;
+  font-size: 14px;
+}
+
+.control-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.control-buttons button {
+  padding: 10px 20px;
+  background: #c89d3d;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.control-buttons button:hover {
+  background: #b8873a;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .preview-3d-container {
+    width: 95%;
+    max-height: 95vh;
+  }
+  
+  .preview-3d-scene {
+    padding: 20px;
+    min-height: 300px;
+  }
+  
+  .mug-3d { transform: scale(0.8); }
+  .tshirt-3d { transform: scale(0.7); }
+  .bottle-3d { transform: scale(0.8); }
+  .box-3d { transform: scale(0.7); }
+}

@@ -1,0 +1,49 @@
+HOW TO ADD IMAGES TO THE ART GALLERY
+=====================================
+
+1. CHOOSE THE RIGHT FOLDER:
+   - nature/      - Natural scenes, landscapes, animals
+   - abstract/    - Abstract art, geometric patterns
+   - business/    - Business, office, corporate images
+   - people/      - Photos of people, portraits
+   - backgrounds/ - Background images, wallpapers
+   - textures/    - Material textures, surfaces
+   - patterns/    - Repeating patterns, designs
+   - icons/       - Icons, symbols, logos
+   - photography/ - General photography
+   - illustrations/ - Illustrated artwork
+   - graphics/    - Digital graphics, designs
+   - logos/       - Logo designs, branding
+
+2. SUPPORTED FORMATS:
+   ✓ JPG/JPEG
+   ✓ PNG  
+   ✓ SVG
+   ✓ WebP
+
+3. NAMING SUGGESTIONS:
+   - Use descriptive names: mountain-sunset.jpg, office-meeting.png
+   - Avoid spaces (use hyphens: my-image.jpg)
+   - Keep names short but clear
+   - Examples: nature-forest.jpg, business-handshake.png, abstract-waves.svg
+
+4. IMAGE REQUIREMENTS:
+   - Size: 200x200px to 1000x1000px recommended
+   - File size: Under 2MB for best performance
+   - Square or rectangular images work best
+
+5. QUICK START:
+   - Drop your images into the appropriate category folder
+   - Refresh the Design Editor
+   - Click the Art Gallery tab (image icon) in the left sidebar
+   - Select your category from the dropdown
+   - Click any image to add it to the canvas
+
+6. SAMPLE IMAGES:
+   I've included sample images in some categories to show how it works:
+   - nature/sample-nature.svg
+   - abstract/sample-abstract.svg  
+   - business/sample-business.svg
+   - icons/sample-icon.svg
+
+The gallery will automatically detect and display your images!

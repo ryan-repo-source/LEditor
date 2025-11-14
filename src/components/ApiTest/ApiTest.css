@@ -1,0 +1,65 @@
+.api-test {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 20px;
+  background: #f9f9f9;
+}
+
+.api-test h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.api-test button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.api-test button:hover {
+  background: #0056b3;
+}
+
+.api-test button:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+}
+
+.test-results {
+  margin-top: 20px;
+  padding: 15px;
+  background: white;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+}
+
+.connection-test, .endpoint-tests {
+  margin-bottom: 15px;
+}
+
+.connection-test h4, .endpoint-tests h4 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.connection-test p, .endpoint-tests p {
+  margin: 5px 0;
+  font-family: monospace;
+}
+
+.error {
+  color: #dc3545;
+  background: #f8d7da;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #f5c6cb;
+}
+
+.error h4 {
+  margin: 0 0 10px 0;
+}

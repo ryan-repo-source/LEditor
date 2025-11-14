@@ -1,0 +1,133 @@
+/* Preview Modal Styles */
+.preview-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.95);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.preview-modal-content {
+  background: linear-gradient(145deg, #1a1a1c 0%, #252528 100%);
+  border-radius: 20px;
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow: hidden;
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.6), 0 0 40px rgba(200, 157, 61, 0.2);
+  border: 1px solid #3a3a3f;
+  animation: scaleIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  display: flex;
+  flex-direction: column;
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.preview-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 28px;
+  background: #242426;
+  border-bottom: 1px solid #3a3a3f;
+}
+
+.preview-modal-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+  text-transform: capitalize;
+}
+
+.preview-close-btn {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: #2f2f33;
+  color: #b4b4b8;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.preview-close-btn:hover {
+  background: #c89d3d;
+  color: #ffffff;
+  transform: scale(1.1) rotate(90deg);
+}
+
+.preview-modal-body {
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse at center, #2a2a2d 0%, #1a1a1c 70%);
+  min-height: 400px;
+  position: relative;
+}
+
+.preview-modal-body::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(circle at 30% 30%, rgba(200, 157, 61, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 70% 70%, rgba(59, 130, 246, 0.03) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.preview-canvas {
+  max-width: 90%;
+  max-height: 70vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  position: relative;
+  z-index: 1;
+}
+
+.preview-modal-footer {
+  padding: 16px 28px;
+  background: #1e1e20;
+  border-top: 1px solid #3a3a3f;
+  text-align: center;
+}
+
+.preview-modal-footer p {
+  margin: 0;
+  font-size: 13px;
+  color: #8a8a8f;
+  font-weight: 500;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
